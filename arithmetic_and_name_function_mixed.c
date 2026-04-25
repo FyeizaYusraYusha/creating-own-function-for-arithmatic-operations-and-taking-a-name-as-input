@@ -37,6 +37,6 @@ scanf(" %c%c%c%c%c",&c1,&c2,&c3,&c4,&c5);
     printf("Substraction=%d\n",sub);
     printf("Multiplication=%d\n",mul);
     printf("Division=%f\n",div);
-printf("This program created by=%c%c%c%c%c",c1,c2,c3,c4,c5);
+printf("This program created by:%c%c%c%c%c",c1,c2,c3,c4,c5);
     return 0;
 }
